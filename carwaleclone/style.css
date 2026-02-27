@@ -1,0 +1,191 @@
+.section1{
+    background: url("C:/Users/Deepak/OneDrive/Desktop/carwala/imgs/bg01-Seltos-Line.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:700px;
+    /* padding: 300px; */
+}
+a{
+    text-decoration: none;
+}
+.sectionh3{
+    margin-top: 0%;
+}
+.section2{
+    background-color: whitesmoke;
+    border: 2px black solid;
+    border-radius: 15px;
+    padding: 40px;
+}
+.allbrand{
+    background-color: white;
+    border: 2px whitesmoke solid;
+    border-radius: 10px;
+    padding: 50px;
+    
+}
+.box{
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 40px;
+    width: 300px;
+    height: 300px;
+    margin-top: 100px;
+}
+.search{
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+.middle-bg{
+    background: url(imgs/tata\ bg2.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+}
+.search1{
+    border-radius: 20px;
+}
+ .card-img-top {
+      border-top-left-radius: 0.5rem;
+      border-top-right-radius: 0.5rem;
+      object-fit: cover;
+      height: 180px;
+ }
+
+
+     .car-card {
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+    .car-card:hover {
+      transform: translateY(-5px);
+    }
+    .car-title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      margin-top: 10px;
+    }
+    .car-price {
+      color: #555;
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    .price-link {
+      color: #007bff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .price-link:hover {
+      text-decoration: underline;
+    }
+
+
+      .news-card {
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      height: 100%;
+    }
+
+    .news-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .news-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .news-meta {
+      font-size: 0.85rem;
+      color: #555;
+    }
+
+    .news-date {
+      float: right;
+      color: #999;
+    }
+
+    .news-content {
+      font-size: 0.9rem;
+      color: #444;
+    }
+
+    .tab-nav .nav-link.active {
+      border-bottom: 3px solid teal;
+      color: teal !important;
+    }
+
+    .tab-nav .nav-link {
+      color: #444;
+      font-weight: 500;
+    }
+
+
+
+        .brand-logo {
+      height: 60px;
+      object-fit: contain;
+    }
+    .brand-card {
+      transition: transform 0.3s;
+      padding: 20px;
+      border: 1px solid #f1f1f1;
+      border-radius: 12px;
+      background-color: #fff;
+    }
+    .brand-card:hover {
+      transform: scale(1.05);
+    }
+    /* header */
+    
+.search1{
+ border-radius: 20px;
+}
+.nav2{
+   position: sticky;
+    top: 0%;
+    z-index: 50;
+}
+/* footer */
+
+        .footer {
+      background-color: #003366;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    .social-icons i {
+      font-size: 20px;
+      margin: 0 10px;
+      padding: 10px;
+      border: 1px solid white;
+      border-radius: 50%;
+    }
+
+    .footer-logo img {
+      max-height: 30px;
+      margin: 10px 15px;
+    }
+
+    .download-buttons img {
+      height: 40px;
+      margin: 5px;
+    }
+
+    .footer hr {
+      border-color: rgba(255,255,255,0.2);
+    }
